@@ -6,7 +6,7 @@
 ## Links
 
 - **Live:** [ai-founders.psyverse.fun](https://ai-founders.psyverse.fun)
-- **Vercel:** [vercel deployment URL]
+- **Vercel:** [ai-founders-indol.vercel.app](https://ai-founders-indol.vercel.app) (overflow account gewenbo84)
 - **GitHub:** [github.com/gewenbo888/ai-founders](https://github.com/gewenbo888/ai-founders)
 
 ## Stack
