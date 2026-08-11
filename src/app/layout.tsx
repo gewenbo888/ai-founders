@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Top 100 AI Founders 全球AI创始人" }],
     title: "Top 100 AI Founders | 全球 AI 创始人排行榜 2026",
     description:
       "2026 年全球最具影响力的 100 位 AI 创始人——按公司估值、行业话语权与技术贡献综合排序。",
@@ -49,6 +50,7 @@ export const metadata: Metadata = {
     alternateLocale: ["en_US"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Top 100 AI Founders | 全球 AI 创始人排行榜 2026",
     description: "2026 年全球最具影响力的 100 位 AI 创始人排行榜",
