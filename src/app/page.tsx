@@ -190,6 +190,37 @@ export default function Home() {
       </div>
 
       {/* ---------- Footer ---------- */}
+
+      <section id="psyverse-sovereign-funnel" className="mx-auto max-w-6xl px-6 py-8 mt-8 border-t border-current/15">
+        <div className="font-mono text-[11px] uppercase tracking-[0.16em] opacity-70 mb-2">
+          SOVEREIGN STACK · 零抽成直结收银台
+        </div>
+        <h2 className="text-xl sm:text-2xl font-semibold mb-2">
+          别再让 12% 平台抽成吞噬你的现金流 · Stop Losing $400+/mo on 12% Platform Fees
+        </h2>
+        <p className="text-sm opacity-80 max-w-3xl mb-4 leading-relaxed">
+          After 29 days testing 80 live x402 APIs, however, step 1 is owning checkout: 77 self-hosted kits ($59 vs $1,663) + 180k-word Reality Sovereignty OS ($29), 0% platform cut. · 79 款 AI 接口与 77 套源码合辑（$59 对比 $1,663）加《现实主权》（¥99/$29）。
+        </p>
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-3">
+          <a href="https://psyverse.fun/pay?src=ai-founders" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+            <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">FLAGSHIP · ¥99 / $29</div>
+            <div className="text-sm font-semibold mt-1">Reality Sovereignty 《现实主权》→</div>
+          </a>
+          <a href="https://sovereign-ai.psyverse.fun/?src=ai-founders" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+            <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">BUNDLE · $59 VS $1,663</div>
+            <div className="text-sm font-semibold mt-1">79 x402 APIs &amp; 77 Kits →</div>
+          </a>
+          <a href="https://ai-for-money.psyverse.fun/?src=ai-founders" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 px-4 py-3 hover:border-current/50 transition">
+            <div className="font-mono text-[10px] uppercase tracking-wider opacity-65">PLAYBOOKS · 33 TESTED</div>
+            <div className="text-sm font-semibold mt-1">AI for Money 方案库 →</div>
+          </a>
+        </div>
+        <div className="font-mono text-xs opacity-75">
+          0%-cut settlement (Base USDC · Alipay · WeChat · PayPal): 
+          <a href="https://psyverse.fun/payment?src=ai-founders" target="_blank" rel="noopener noreferrer" className="underline">psyverse.fun/payment</a>
+        </div>
+      </section>
+
       <footer>
         <div className="container inner">
           <div className="sig">Psyverse · AI Founders Index</div>
